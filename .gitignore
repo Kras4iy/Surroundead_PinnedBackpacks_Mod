@@ -1,0 +1,25 @@
+# Generated release assets belong in GitHub Releases, not source control.
+/dist/
+/vendor/
+/.test-output/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.env
+.env.*
+# Local game/development data must never be published.
+/backups/
+/runs/
+/staging/
+/dependencies/
+/installation.json
+/STATUS.json
+state.json*
+*.sav
+*.jmap
+*.usmap
+*.log
+*.dmp
+*.dll
+*.exe

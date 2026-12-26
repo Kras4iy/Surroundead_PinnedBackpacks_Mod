@@ -1,0 +1,18 @@
+{
+  "id": "PinnedBackpacks",
+  "name": "PinnedBackpacks",
+  "version": "1.0.1",
+  "license": "MIT",
+  "game": "SurrounDead",
+  "tested_steam_build": "27632406",
+  "tested_executable_sha256": "c58993dd80e03430e892bf9c006b42fd8b02f472488c4d1c387475f8bce28abf",
+  "tested_engine": "5.6.1",
+  "platform": "Windows x64",
+  "singleplayer_only": true,
+  "ue4ss": {
+    "version": "4.0.0",
+    "release_url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/tag/v4.0.0",
+    "archive_url": "https://github.com/UE4SS-RE/RE-UE4SS/releases/download/v4.0.0/UE4SS_v4.0.0.zip",
+    "archive_sha256": "251ad0d1381a241750e036f5918cbf2b5d7ec58ebc608cb2dd09d459d0c81e45"
+  }
+}

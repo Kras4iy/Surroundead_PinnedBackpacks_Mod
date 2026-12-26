@@ -1,0 +1,4 @@
+* text=auto eol=lf
+# Preserve the exact tested runtime bytes on every checkout.
+src/** -text
+*.zip binary
